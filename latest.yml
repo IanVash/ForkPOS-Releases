@@ -1,8 +1,8 @@
-version: 0.1.11
+version: 0.1.13
 files:
-  - url: ForkPOS-Setup-0.1.11.exe
-    sha512: ipevw3f4me6FjdIWiVJOkC3Hl4G+dlooOalnGrv0uOJMfZsUeRt+eX6ALt1P2SP63OQ8g+ifbxghxtOmKqBORQ==
-    size: 102480897
-path: ForkPOS-Setup-0.1.11.exe
-sha512: ipevw3f4me6FjdIWiVJOkC3Hl4G+dlooOalnGrv0uOJMfZsUeRt+eX6ALt1P2SP63OQ8g+ifbxghxtOmKqBORQ==
-releaseDate: '2026-07-06T21:38:25.346Z'
+  - url: ForkPOS-Setup-0.1.13.exe
+    sha512: CR5ltBpWXuBvKTUy+lObT0XYD9tLCqFb8OkdIGNCkb5gUJ0V+jbqqTivF91/T81HRd/7yi1YjOAdOaKUfzFwfQ==
+    size: 102482721
+path: ForkPOS-Setup-0.1.13.exe
+sha512: CR5ltBpWXuBvKTUy+lObT0XYD9tLCqFb8OkdIGNCkb5gUJ0V+jbqqTivF91/T81HRd/7yi1YjOAdOaKUfzFwfQ==
+releaseDate: '2026-07-11T22:09:18.252Z'
